@@ -4,7 +4,7 @@ Refer to [README](https://github.com/flutter-moum/flutter_sim_info) for installi
 
 ### [Common data](https://github.com/flutter-moum/flutter_sim_info/wiki/Common-data)
  Feature | Description
- --- | ---
+ :--- | ---
  Allows VoIP | Indicates if the carrier allows making VoIP calls on its network.
  Carrier Name | The name of the user’s home cellular service provider.
  ISO Country Code | The ISO country code for the user’s cellular service provider.
