@@ -1,4 +1,4 @@
-This wiki explains what data you can get, what it is, and how to get is.
+This wiki explains what data you can get, what it is, and how to get.
 
 Refer to [README](https://github.com/flutter-moum/flutter_sim_info) for installing and useage.
 
