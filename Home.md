@@ -9,10 +9,12 @@ Refer to [Readme](https://github.com/flutter-moum/flutter_sim_info) for installi
 * Mobile Country code
 * Mobile Network code
 
+<br/>
 
 ### [Only android](https://github.com/flutter-moum/flutter_sim_info/wiki/Only-android)
 * Not in the current version.
 
+<br/>
 
 ### Error result
 * SIM_STATE_NOT_READY
