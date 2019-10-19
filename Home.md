@@ -3,11 +3,13 @@ This wiki explains what data you can get, what it is, and how to get.
 Refer to [README](https://github.com/flutter-moum/flutter_sim_info) for installing and useage.
 
 ### [Common data](https://github.com/flutter-moum/flutter_sim_info/wiki/Common-data)
-* Allows Voip
-* Carrier Name
-* ISO country code
-* Mobile Country code
-* Mobile Network code
+ Feature | Description
+ --- | ---
+ Allows VoIP | Indicates if the carrier allows making VoIP calls on its network.
+ Carrier Name | The name of the user’s home cellular service provider.
+ ISO Country Code | The ISO country code for the user’s cellular service provider.
+ Mobile Country Code | The mobile country code (MCC) for the user’s cellular service provider.
+ Mobile Network Code | The mobile network code for the user’s cellular service provider.
 
 <br/>
 
