@@ -2,7 +2,7 @@ This wiki explains what data you can get, what it is, and how to get is.
 
 Refer to [Readme](https://github.com/flutter_moum/flutter_sim_info) for installing and useage.
 
-### [Common data](https://github.com/flutter_moum/flutter_sim_info/wiki/%EA%B3%B5%ED%86%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0)
+### [Common data](https://github.com/flutter-moum/flutter_sim_info/wiki/Common-data)
 * Allows Voip
 * Carrier Name
 * ISO country code
@@ -10,7 +10,7 @@ Refer to [Readme](https://github.com/flutter_moum/flutter_sim_info) for installi
 * Mobile Network code
 
 
-### [Only android](https://github.com/flutter_moum/flutter_sim_info/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0)
+### [Only android](https://github.com/flutter-moum/flutter_sim_info/wiki/Only-android)
 * Not in the current version.
 
 
