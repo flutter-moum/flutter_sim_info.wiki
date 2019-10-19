@@ -9,7 +9,7 @@ Refer to [README](https://github.com/flutter-moum/flutter_sim_info) for installi
  Carrier Name | The name of the user’s home cellular service provider.
  ISO Country Code | The ISO country code for the user’s cellular service provider.
  Mobile Country Code | The mobile country code (MCC) for the user’s cellular service provider.
- Mobile Network Code | The mobile network code for the user’s cellular service provider.
+ Mobile Network Code | The mobile network code (MNC) for the user’s cellular service provider.
 
 <br/>
 
