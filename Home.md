@@ -1,6 +1,6 @@
 This wiki explains what data you can get, what it is, and how to get is.
 
-Refer to [Readme](https://github.com/flutter-moum/flutter_sim_info) for installing and useage.
+Refer to [README](https://github.com/flutter-moum/flutter_sim_info) for installing and useage.
 
 ### [Common data](https://github.com/flutter-moum/flutter_sim_info/wiki/Common-data)
 * Allows Voip
