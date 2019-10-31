@@ -19,10 +19,10 @@ Refer to [README](https://github.com/flutter-moum/flutter_sim_info) for installi
 <br/>
 
 ### Error result
-* SIM_STATE_NOT_READY
+* "SIM_STATE_NOT_READY"
 > On android: Call getSimState method and if SIM_STATE_READY is not returned, this error will be returned.  
 > On iOS: Get SIM data and if return NIL, this error will be returned.
-* PERMISSION_DENIED
+* "PERMISSION_DENIED"
 > On android: Have not READ_PHONE_STATE permission, this error will be returned.
-* null (string message)
+* "null"
 > On android: An error occurs when all of the above conditions are passed but no data is available.
